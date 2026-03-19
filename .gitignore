@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# clasp (if you use it)
+.clasp.json
+
+# OS
+.DS_Store
+Thumbs.db
